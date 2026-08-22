@@ -8,7 +8,7 @@ I work at the intersection of research, industry and executive education, helpin
 
 ## Education
 
-- MBA. Universidad de Chile
+- MBA, Universidad de Chile
 - M.Sc. in Artificial Intelligence, Universidad Adolfo Ibáñez
 - M.Sc. in IT Management and Telecommunications, Universidad Andrés Bello
 - Electronic Engineering

@@ -4,16 +4,12 @@ Executive Scholar in Artificial Intelligence, Business Strategy and Digital Tran
 
 I work at the intersection of research, industry and executive education, helping organizations leverage Artificial Intelligence, data and emerging technologies to create sustainable competitive advantages.
 
----
-
 ## Education
 
 - MBA, Universidad de Chile
 - M.Sc. in Artificial Intelligence, Universidad Adolfo Ibáñez
 - M.Sc. in IT Management and Telecommunications, Universidad Andrés Bello
 - Electronic Engineering
-
----
 
 ## Professional Experience
 
@@ -26,8 +22,6 @@ Organizations include:
 - Schneider Electric
 - ENGIE Services
 
----
-
 ## Teaching
 
 Areas of instruction include:
@@ -38,8 +32,6 @@ Areas of instruction include:
 - Generative AI
 - Industry Applied Projects
 
----
-
 ## Research Interests
 
 - Artificial Intelligence Strategy
@@ -47,8 +39,6 @@ Areas of instruction include:
 - Industrial AI Resilience
 - Organizational Decision Systems
 - Digital Transformation
-
----
 
 ## Publications & Research
 
@@ -62,9 +52,13 @@ Areas of instruction include:
 - Capable but Not Authorized
 - Explaining AI Adoption–Performance Decoupling
 
----
-
 ## Connect
 
 - LinkedIn: https://www.linkedin.com/in/felipe-castillo-ducaud/
 - ORCID: https://orcid.org/0009-0001-2612-3848
+
+**Felipe Castillo Ducaud**
+
+Founder & Editor — Industrial AI Review (IIAR)
+
+MBA | Artificial Intelligence | Deep Learning | Industrial Digital Transformation

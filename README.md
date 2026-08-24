@@ -56,9 +56,3 @@ Areas of instruction include:
 
 - LinkedIn: https://www.linkedin.com/in/felipe-castillo-ducaud/
 - ORCID: https://orcid.org/0009-0001-2612-3848
-
-**Felipe Castillo Ducaud**
-
-Founder & Editor — Industrial AI Review (IIAR)
-
-MBA | Artificial Intelligence | Deep Learning | Industrial Digital Transformation
